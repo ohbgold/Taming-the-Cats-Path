@@ -4,7 +4,7 @@ A top-down puzzle game made in Unity 6. Move the furniture so the robot vacuum c
 
 가구를 옮겨, 고양이보다 로봇청소기가 먼저 충전하게 만드는 탑뷰 퍼즐 게임입니다.
 
-- **Playtime video:** [YouTube link]
+- **Playtime video:** https://youtu.be/Q1kQNka7KCI
 - **Project report:** `Taming_the_Cats_Path_Final_Report.pptx`
 - **Developer:** Oh Hyeonbin (solo project) · 3D Game Basics final project
 
